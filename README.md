@@ -12,7 +12,7 @@ The goal of this project was to explore the strengths and limitations of distanc
 
 ## 📂 Repository Structure
 
-### 1. Part A: Classification of Structured Data (`Irfan_Gazi_assignment1a.ipynb`)
+### 1. Part A: Classification of Structured Data 
 **Dataset:** [UCI Adult Income Dataset](https://archive.ics.uci.edu/ml/datasets/adult)  
 **Objective:** Predict whether an individual's income exceeds $50,000/year based on 14 attributes (e.g., age, education, hours-per-week).
 
@@ -24,7 +24,7 @@ The goal of this project was to explore the strengths and limitations of distanc
 
 **Key Finding:** Feature selection significantly reduced dimensionality while maintaining competitive accuracy compared to the full model, highlighting the redundancy in demographic data.
 
-### 2. Part B: Classification of Unstructured Data (`Irfan_Gazi_assignment1b.ipynb`)
+### 2. Part B: Classification of Unstructured Data 
 **Dataset:** [CIFAR-10](https://www.cs.toronto.edu/~kriz/cifar.html)  
 **Objective:** Classify 32x32 color images into 10 classes (airplanes, cars, birds, etc.).
 
